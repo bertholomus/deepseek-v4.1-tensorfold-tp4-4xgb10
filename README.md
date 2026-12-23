@@ -17,6 +17,8 @@ tags:
 
 # DeepSeek-V4.1-Flash-1017 on four DGX Spark (GB10) nodes: a TensorFold TP4 engine
 
+![DeepSeek V4.1 Flash, 4.0 bpw on TP4 over 4× DGX Spark: 137.7 tok/s for one session, 290.1 tok/s total for 32 sessions, 3,297 tok/s prefill, 1M tokens a request of context](docs/card.svg)
+
 > **Maintenance mode.** This recipe is stable at v0.3.7. We still answer issues and review bug-fix pull requests, but we are not adding new features. Our active work is on [GLM-5.3 on four DGX Sparks](https://github.com/bertholomus/glm-5.3-exlr8-4x-spark).
 
 Weights: [bertholomus/DeepSeek-V4.1-Flash-1017-EXL3-4.0bpw](https://huggingface.co/bertholomus/DeepSeek-V4.1-Flash-1017-EXL3-4.0bpw)
