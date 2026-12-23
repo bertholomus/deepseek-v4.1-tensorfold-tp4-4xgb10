@@ -1,20 +1,3 @@
----
-license: apache-2.0
-library_name: tensorfold
-pipeline_tag: image-text-to-text
-tags:
-  - deepseek
-  - deepseek-v4.1
-  - exl3
-  - tensorfold
-  - dgx-spark
-  - gb10
-  - speculative-decoding
-  - tensor-parallel
-  - moe
-  - vision
----
-
 # DeepSeek-V4.1-Flash-1017 on four DGX Spark (GB10) nodes: a TensorFold TP4 engine
 
 ![DeepSeek V4.1 Flash, 4.0 bpw on TP4 over 4× DGX Spark: 137.7 tok/s for one session, 290.1 tok/s total for 32 sessions, 3,297 tok/s prefill, 1M tokens a request of context](docs/card.svg)
